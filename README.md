@@ -5,8 +5,7 @@
 
 💬 Ask me about C programming or embedded projects.  
 
-📫 Connect with me:[LinkedIn][https://www.linkedin.com/in/sheebha-m54/] 
-                    [Email][esthersheebha54@gmail.com]
+📫 LinkedIn: https://linkedin.com/in/sheebha-m54 | ✉️ esthersheebha54@gmail.com
 ---
 
 ## 🛠 Technical Skills
